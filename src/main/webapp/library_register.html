@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Registration</title>
+</head>
+<body>
+
+    <h2>Library Registration Form</h2>
+
+    <form action="RegisterLibraryServlet" method="post">
+
+        Member Name:
+        <input type="text" name="memberName"><br><br>
+
+        Book Title:
+        <input type="text" name="bookTitle"><br><br>
+
+        Email:
+        <input type="email" name="email"><br><br>
+
+        Genre:
+        <select name="genre">
+            <option>Fiction</option>
+            <option>Science</option>
+            <option>History</option>
+            <option>Technology</option>
+        </select><br><br>
+
+        Membership:
+        <input type="radio" name="membership" value="Monthly"> Monthly
+        <input type="radio" name="membership" value="Yearly"> Yearly
+        <br><br>
+
+        Services:
+        <input type="checkbox" name="services" value="Reading Room"> Reading Room
+        <input type="checkbox" name="services" value="Digital Library"> Digital Library
+        <input type="checkbox" name="services" value="Book Renewal"> Book Renewal
+        <br><br>
+
+        Remarks:
+        <textarea name="remarks"></textarea>
+        <br><br>
+
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>

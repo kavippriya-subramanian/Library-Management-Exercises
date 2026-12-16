@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Book Rating</title>
+</head>
+<body>
+
+    <h2>Library Book Rating</h2>
+
+    <form action="ReviewServlet" method="post">
+
+        Book Condition:
+        <input type="radio" name="condition" value="1" required>1
+        <input type="radio" name="condition" value="2">2
+        <input type="radio" name="condition" value="3">3
+        <input type="radio" name="condition" value="4">4
+        <input type="radio" name="condition" value="5">5
+        <br><br>
+
+        Book Content:
+        <input type="radio" name="content" value="1" required>1
+        <input type="radio" name="content" value="2">2
+        <input type="radio" name="content" value="3">3
+        <input type="radio" name="content" value="4">4
+        <input type="radio" name="content" value="5">5
+        <br><br>
+
+        Library Service:
+        <input type="radio" name="service" value="1" required>1
+        <input type="radio" name="service" value="2">2
+        <input type="radio" name="service" value="3">3
+        <input type="radio" name="service" value="4">4
+        <input type="radio" name="service" value="5">5
+        <br><br>
+
+        <input type="submit" value="Submit Rating">
+
+    </form>
+
+</body>
+</html>
